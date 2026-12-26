@@ -1,0 +1,157 @@
+{
+  "receitas": [
+    {
+      "id": 1,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-lumn.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-alesia-kozik.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "titulo": "Ovo de Cordana",
+      "imagem": "/src/assets/imgs/pexels-mikhail-nilov.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-rodnae-productions.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-antoni-shkraba.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-alleksana.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-trang-doan.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-trang-doan2.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "titulo": "Ovo com arroz e pepino",
+      "imagem": "/src/assets/imgs/pexels-daria-shevtsova.png",
+      "tempo": "25 minutos",
+      "porcoes": "serve 2 pessoas",
+      "ingredientes": [
+        "Ovos",
+        "Arroz",
+        "Pepino",
+        "Sal",
+        "Alho"
+      ],
+      "preparo": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae in facilis aliquam ducimus suscipit vero soluta ipsum ex ut aspernatur iste necessitatibus porro alias libero, iure perspiciatis. Ut, minus consectetur?",
+      "fonte": "Tudo Gostoso",
+      "link": "#"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhando com Flexbox</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: row; /*row, row-reverse, column, column-reverse*/
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .container div{
+            padding: 24px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div style="background-color: rgb(5, 128, 128);">1</div>
+        <div style="background-color: rgb(47, 0, 255);">2</div>
+        <div style="background-color: rgb(255, 0, 255);">3</div>
+        <div style="background-color: rgb(255, 230, 0);">4</div>
+        <div style="background-color: rgb(255, 8, 0);">5</div>
+    </div>
+</body>
+</html>

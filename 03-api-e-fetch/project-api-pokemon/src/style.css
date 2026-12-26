@@ -1,0 +1,64 @@
+.tabela { 
+    border-collapse: collapse;
+    width: auto;
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: sans-serif;
+    border: 1px solid #dddddd;
+}
+
+.tabela th, .tabela td {
+    padding: 8px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+.tabela th {
+    background-color: #333;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.tabela tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.tabela tr:hover {
+    background-color: #f1f1f1;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.botoes button {
+    background-color: #333; 
+    color: #ffffff;            
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.botoes button:hover:not(:disabled) {
+    background-color: #555;
+}
+
+.botoes button:disabled {
+    background-color: #e0e0e0; 
+    color: #a1a1a1;            
+    cursor: not-allowed;       
+}
+
+.tabela td img {
+    display: block;
+    margin: 0 auto;
+    width: 50px;
+    height: auto;
+}

@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.header-conteudo {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 32px;
+    height: auto;
+}
+
+.header-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.subtitulo {
+    font-size: 0.8rem;
+    color: #666;
+    font-weight: 400;
+}
+
+
+/*CSS PAGINA DE ERRO*/
+.mensagem-erro {
+    font-size: 60px;
+    font-weight: 200;
+    margin-bottom: 40px;
+    color: #222;
+    text-align: center;
+}
+
+.img-404 {
+    max-width: 100%;
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.paginacao {
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.btn-paginacao {
+    border: 1px solid #ff8a8a;
+    background-color: white;
+    color: #ff8a8a;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.btn-paginacao.active {
+    background-color: #ff8a8a;
+    color: white;
+}
+
+.footer {
+    background-color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    padding: 20px 40px;
+    gap: 10px;
+    border-top: 1px solid #eaeaea;
+}
+
+.img-footer img {
+    width: 20px;
+    opacity: 0.6; 
+}
+
+.text-footer {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.conteudo {
+    flex: 1; 
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto; 
+    width: 100%;
+}
+
+.receitas {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    .receitas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.card {
+    border: 1px solid #EB5757;
+    border-radius: 6px;
+    background-color: #fff;
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+}
+
+.imagem-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; 
+    display: block;
+}
+
+.titulo-card {
+    background-color: rgba(219, 93, 93, 0.85); 
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: -50px; 
+    position: relative;
+    z-index: 2;
+}
+
+.titulo-card h2 {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.descricao-card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.detalhes-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.detalhes-card img {
+    width: 18px;
+    height: 18px;
+}
+
+
+/* Receitas */
+
+.conteudo-receita {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.topo-image {
+    position: relative;
+    width: 100%;
+    height: 350px; 
+    overflow: hidden;
+}
+
+.topo-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.titulo-receita {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%); 
+    width: 100%;
+    background-color: rgba(219, 93, 93, 0.85);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.titulo-receita h1 { 
+    font-size: 2.2rem; 
+    font-weight: 500; 
+    color: #ffffff; 
+}
+
+.detalhes-receita { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+    margin-bottom: 40px; 
+}
+
+.detalhe-item { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    font-size: 0.95rem; 
+    color: #555; 
+}
+
+.detalhe-item img { 
+    width: 20px; 
+}
+
+.container-texto {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.ingredientes, .preparo, .fonte { 
+    margin-bottom: 40px; 
+    color: #444; 
+}
+
+.ingredientes ul { 
+    list-style-position: inside; 
+}
+
+.ingredientes li, .preparo p { 
+    font-size: 1rem; 
+    line-height: 1.8; 
+    text-align: justify; 
+}
+
+.fonte a { 
+    color: #db5d5d; 
+    font-weight: bold; 
+    text-decoration: none; 
+}
+
+.fonte a:hover { 
+    text-decoration: underline; 
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>Pomodoro</title>
+  </head>
+  <body>
+    <div id="timer-mensagem"></div>
+
+    <header class="cabecalho-logo">
+      <img src="/src/assets/icons/logo.png" alt="Logo" id="logo" />
+    </header>
+    
+    <img src="/src/assets/imgs/fundo.png" alt="Cenario de fundo" id="img-fundo" />
+    <img src="/src/assets/imgs/portal.png" alt="Cenario de fundo" id="img-portal" />
+    <img src="/src/assets/imgs/nave.png" alt="Cenario de fundo" id="img-fundo-esq" />
+    <img src="/src/assets/imgs/cop-time.png" alt="Personagem Rick" id="img-personagem-dir" />
+
+    <div class="conteudo">
+      <div class="painel-ciclos">
+        <h3>Ciclos Completos <span id="contador-ciclos">0</span></h3>
+        <div id="icone-progresso">
+        </div>
+      </div>
+
+      <div class="portal-central" name="pomodoro">
+        <h2 id="fase-atual-texto">Foco Interdimensional</h2>
+        <h1 id="tempo-display">25:00</h1>
+      
+        <div class="botoes-controle">
+          <button id="btn-iniciar">Iniciar</button>
+          <button id="btn-pausar">Pausar</button>
+          <button id="btn-resetar">Resetar</button>
+        </div>
+      </div>
+
+      <div class="fases-selecao">
+        <button id="btn-pomodoro">Trabalho (25min)</button>
+        <button id="btn-pausa-curta">Pausa Curta (5min)</button>
+        <button id="btn-pausa-longa">Pausa Longa (15min)</button>
+      </div>
+
+      <div class="configuracoes">
+        <h3>Configurações</h3>
+        <label>Foco (min): <input type="number" id="cfg-foco" value="25" min="1" max="180"></label>
+        <label>Pausa Curta (min): <input type="number" id="cfg-curta" value="5" min="1" max="60"></label>
+        <label>Pausa Longa (min): <input type="number" id="cfg-longa" value="15" min="1" max="90"></label>
+        <label>Qtd. Ciclos: <input type="number" id="cfg-ciclos" value="4" min="1" max="12"></label>
+        <button id="btn-salvar-cfg">Salvar Configurações</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

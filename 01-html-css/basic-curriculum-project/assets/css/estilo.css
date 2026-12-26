@@ -1,0 +1,58 @@
+        *{
+            padding: 0; margin: 0;
+        }
+        
+        .cabecalho {
+            background-color: #172436;
+            color: #FFFFFF;
+            text-align: center;
+            padding-bottom: 8px;
+            background: linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(31, 31, 102, 1) 47%, rgba(35, 69, 148, 0.93) 100%);
+        }
+
+       
+        .menu {
+            background-color: #000000;
+            padding: 8px;
+            
+        }   
+
+        .menu-link:link { 
+            color: #FFFFFF;
+            text-decoration: none;
+        }
+
+        .menu-link:visited {
+            color: #F1F1F1;
+            text-decoration: none;
+
+        }
+
+        .menu-link:hover {
+            color: 010101;
+            background-color: rgb(128, 68, 86);
+        }
+
+        .cabecalho-foto {
+            border-radius: 100%;
+            padding: 15px;
+            border: 2px #000000 solid;
+            padding: 0;
+            margin: 8;
+        }
+
+        .conteudo {
+            margin: 10px;
+            text-align: justify;
+            padding: 20px;
+
+            
+
+        }
+        
+        .galeria {
+            width: 300;
+            height: 300;
+            align-items: center;
+
+        }
